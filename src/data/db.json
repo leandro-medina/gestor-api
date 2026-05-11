@@ -1,0 +1,59 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Laptop Dell Inspiron",
+      "category": "Electrónica",
+      "price": 850.00,
+      "stock": 15,
+      "minStock": 5,
+      "sku": "DELL-INS-001",
+      "description": "Laptop Dell Inspiron 15 pulgadas, 8GB RAM, 256GB SSD"
+    },
+    {
+      "id": "2",
+      "name": "Mouse Logitech MX3",
+      "category": "Accesorios",
+      "price": 45.00,
+      "stock": 3,
+      "minStock": 10,
+      "sku": "LOG-MX3-002",
+      "description": "Mouse inalámbrico ergonómico"
+    },
+    {
+      "id": "3",
+      "name": "Monitor Samsung 24\"",
+      "category": "Electrónica",
+      "price": 220.00,
+      "stock": 0,
+      "minStock": 3,
+      "sku": "SAM-MON-003",
+      "description": "Monitor Full HD 24 pulgadas"
+    },
+    {
+      "id": "4",
+      "name": "Teclado Mecánico Redragon",
+      "category": "Accesorios",
+      "price": 60.00,
+      "stock": 20,
+      "minStock": 5,
+      "sku": "RED-TEC-004",
+      "description": "Teclado mecánico RGB retroiluminado"
+    },
+    {
+      "id": "5",
+      "name": "Auriculares Sony WH-1000XM4",
+      "category": "Audio",
+      "price": 280.00,
+      "stock": 7,
+      "minStock": 3,
+      "sku": "SON-AUR-005",
+      "description": "Auriculares inalámbricos con cancelación de ruido"
+    }
+  ],
+  "categories": [
+    { "id": "1", "name": "Electrónica" },
+    { "id": "2", "name": "Accesorios" },
+    { "id": "3", "name": "Audio" }
+  ]
+}
